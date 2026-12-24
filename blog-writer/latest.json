@@ -1,10 +1,10 @@
 {
-  "version": "2026.11.27-1",
-  "notes": "카페 원고 첫 시도에 사진 수 통과(파트마다 3장씩)",
-  "zip": "https://raw.githubusercontent.com/motmot-cafe/motmot-runner/main/blog-writer/motmot-blog-writer-2026.11.27-1.zip",
-  "sha256": "bedd5c4edf45a6cbf4d5b5f0bf378d38867cb6bcb5ef5c35d97abbab14ed85c0",
-  "exe_sha256": "7bac9da20385d1716462b9f688db0b893da0a747c6fc7c2a3bacd2b7e23d3b63",
-  "size": 41362577,
+  "version": "2026.12.24-1",
+  "notes": "블로그 지수 최근 포스팅에 글 사진 · 비공개 표지",
+  "zip": "https://raw.githubusercontent.com/motmot-cafe/motmot-runner/main/blog-writer/motmot-blog-writer-2026.12.24-1.zip",
+  "sha256": "93eb639dd53302c77826dace8024036feecee3d36a25cec967655e681f2accd0",
+  "exe_sha256": "9a61767afcb0974d49cbd648201cbd6eab925618140d291d49a74b250f329630",
+  "size": 41363726,
   "claude_code": {
     "min": "2.1.284",
     "latest": "2.1.332"
