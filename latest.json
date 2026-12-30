@@ -1,7 +1,7 @@
 {
-  "version": "0.9.22",
-  "notes": "작게 보기(한 줄 안내바)가 저절로 풀리며 창이 커지던 것을 고쳤습니다",
-  "zip": "https://raw.githubusercontent.com/motmot-cafe/motmot-runner/main/pension-sync-0.9.22.zip",
-  "sha256": "765c983bb551c20a045c54fd3678e551a67ef8327200a28d6efe83b9ec0f0d09",
-  "kakao": "2026.12.29-1"
+  "version": "0.9.23",
+  "notes": "여기어때 시즌 요금이 2027 요금표와 맞는지 칸마다 확인해 보여 줍니다(읽기만 합니다)",
+  "zip": "https://raw.githubusercontent.com/motmot-cafe/motmot-runner/main/pension-sync-0.9.23.zip",
+  "sha256": "3754a1b43c6f92804364623b29d19dee14a4a23afe05ad3f7eff202a22eb4eaf",
+  "kakao": "2026.12.30-1"
 }
