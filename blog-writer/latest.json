@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.30-1",
-  "notes": "업데이트가 exe 옆에 못 쓸 때 다른 길로 · 안 되면 까닭을 말함",
-  "zip": "https://raw.githubusercontent.com/motmot-cafe/motmot-runner/main/blog-writer/motmot-blog-writer-2026.12.30-1.zip",
-  "sha256": "c7e000d1ef9957b2ed70590ce307b28cec17a3c178a8e7b4849e2cf541a27e96",
-  "exe_sha256": "77d3fce9fde9b1d00927eb03605d90b73351da8b7397047abd209f8f02f2d317",
-  "size": 41486826,
+  "version": "2026.12.30-2",
+  "notes": "필체 자료를 원고기가 스스로 모읍니다(네이버 상위 글 · 설정 › 필체 자료 모으기)",
+  "zip": "https://raw.githubusercontent.com/motmot-cafe/motmot-runner/main/blog-writer/motmot-blog-writer-2026.12.30-2.zip",
+  "sha256": "c9604e71e8682a7154a56d68e73c2194d8cf0157ecee7261a839e48b3853e698",
+  "exe_sha256": "d3a4ceb8720660a25d6b3c6996078c71c661cb811a9b1018cb7964e7bfbe76c8",
+  "size": 41541504,
   "claude_code": {
     "min": "2.1.284",
     "latest": "2.1.332"
