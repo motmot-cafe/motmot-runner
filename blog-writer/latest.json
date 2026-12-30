@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.24-1",
-  "notes": "블로그 지수 최근 포스팅에 글 사진 · 비공개 표지",
-  "zip": "https://raw.githubusercontent.com/motmot-cafe/motmot-runner/main/blog-writer/motmot-blog-writer-2026.12.24-1.zip",
-  "sha256": "93eb639dd53302c77826dace8024036feecee3d36a25cec967655e681f2accd0",
-  "exe_sha256": "9a61767afcb0974d49cbd648201cbd6eab925618140d291d49a74b250f329630",
-  "size": 41363726,
+  "version": "2026.12.30-1",
+  "notes": "업데이트가 exe 옆에 못 쓸 때 다른 길로 · 안 되면 까닭을 말함",
+  "zip": "https://raw.githubusercontent.com/motmot-cafe/motmot-runner/main/blog-writer/motmot-blog-writer-2026.12.30-1.zip",
+  "sha256": "c7e000d1ef9957b2ed70590ce307b28cec17a3c178a8e7b4849e2cf541a27e96",
+  "exe_sha256": "77d3fce9fde9b1d00927eb03605d90b73351da8b7397047abd209f8f02f2d317",
+  "size": 41486826,
   "claude_code": {
     "min": "2.1.284",
     "latest": "2.1.332"
